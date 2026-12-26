@@ -1,0 +1,6 @@
+{
+  "name": "Hitch",
+  "description": "Every Moment Matters — Intentional, verified Sri Lankan & diaspora matchmaking with opt-in Porondam compatibility, AI Relationship Coach guidance, and liquid-glass calm.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

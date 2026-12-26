@@ -1,0 +1,1693 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Portal — Hitch</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f581d724f5b2c9bf===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'blush-tint': '#F1DCE2',
+        'blush-pill': '#F1DCE2',
+        'on-blush-pill': '#1E1917',
+        'sage-leaf': '#2F5240',
+        'sage-mist': '#DDE8DF',
+        'on-sage-mist': '#1E1917',
+        'charcoal-ink': '#1E1917',
+        'light-primary': '#2F5240',
+        'light-on-primary': '#CFE0D2',
+        'light-primary-container': '#DDE8DF',
+        'light-on-primary-container': '#1E1917',
+        'light-secondary': '#5E524C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EFE3D3',
+        'light-on-secondary-container': '#1E1917',
+        'light-tertiary': '#8E4B62',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F1DCE2',
+        'light-on-tertiary-container': '#1E1917',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#F7F3EE',
+        'light-on-background': '#1E1917',
+        'light-surface': '#F7F3EE',
+        'light-surface-dim': '#EFE3D3',
+        'light-surface-bright': '#FFFCF8',
+        'light-surface-container-lowest': '#FFFCF8',
+        'light-surface-container-low': '#F7F3EE',
+        'light-surface-container': '#EFE3D3',
+        'light-surface-container-high': '#DDE8DF',
+        'light-surface-container-highest': '#CFE0D2',
+        'light-on-surface': '#1E1917',
+        'light-surface-variant': '#EFE3D3',
+        'light-on-surface-variant': '#5E524C',
+        'light-outline': '#8C7D75',
+        'light-outline-variant': '#D9CFC6',
+        'light-inverse-surface': '#1E1917',
+        'light-inverse-on-surface': '#F7F3EE',
+        'light-inverse-primary': '#CFE0D2',
+        'light-shadow': '#30201A',
+        'light-scrim': '#1E1917',
+        'dark-primary': '#CFE0D2',
+        'dark-on-primary': '#101412',
+        'dark-primary-container': '#2F5240',
+        'dark-on-primary-container': '#DDE8DF',
+        'dark-secondary': '#D8B67E',
+        'dark-on-secondary': '#1E1917',
+        'dark-secondary-container': '#2A2421',
+        'dark-on-secondary-container': '#EFE3D3',
+        'dark-tertiary': '#D69AAE',
+        'dark-on-tertiary': '#2B1820',
+        'dark-tertiary-container': '#472934',
+        'dark-on-tertiary-container': '#F1DCE2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#12100F',
+        'dark-on-background': '#F7F3EE',
+        'dark-surface': '#12100F',
+        'dark-surface-dim': '#12100F',
+        'dark-surface-bright': '#2E2825',
+        'dark-surface-container-lowest': '#1A1614',
+        'dark-surface-container-low': '#221D1B',
+        'dark-surface-container': '#2A2421',
+        'dark-surface-container-high': '#352D29',
+        'dark-surface-container-highest': '#423833',
+        'dark-on-surface': '#F7F3EE',
+        'dark-surface-variant': '#2A2421',
+        'dark-on-surface-variant': '#C7BDB7',
+        'dark-outline': '#7D7069',
+        'dark-outline-variant': '#3D3430',
+        'dark-inverse-surface': '#F7F3EE',
+        'dark-inverse-on-surface': '#1E1917',
+        'dark-inverse-primary': '#2F5240',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.9px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '380ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0.8, 0.2, 1)',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script data-stitch-original-src="b7dd7e5cf785bc50===../../theme.js">(function () {
+  var STORAGE_KEY = 'hitch-theme';
+
+  function injectLiquidGlassStyles() {
+    if (document.getElementById('hitch-liquid-glass-styles')) return;
+    var style = document.createElement('style');
+    style.id = 'hitch-liquid-glass-styles';
+    style.textContent = [
+      '/* === Apple iOS 18 / visionOS Quiet Luxury Liquid Glass (Warm Pearl, Champagne, Espresso Obsidian & Botanical Sage) === */',
+      'html, body {',
+      '  transition: background-color 320ms cubic-bezier(0.22, 1, 0.36, 1), color 260ms ease;',
+      '  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", sans-serif;',
+      '  color: #1E1917;',
+      '}',
+      'h1, h2, .font-headline, .font-display {',
+      '  font-family: "Cormorant Garamond", Georgia, serif;',
+      '  letter-spacing: -0.02em;',
+      '}',
+      'body.bg-light-surface, body.bg-light-background {',
+      '  background-color: #F7F3EE !important;',
+      '  background-image:',
+      '    radial-gradient(85% 55% at 10% 6%, #EFE3D3 0%, rgba(247, 243, 238, 0) 64%),',
+      '    radial-gradient(75% 55% at 88% 16%, #DDE8DF 0%, rgba(247, 243, 238, 0) 62%),',
+      '    radial-gradient(80% 55% at 52% 48%, #F1DCE2 0%, rgba(247, 243, 238, 0) 68%),',
+      '    radial-gradient(75% 55% at 86% 84%, #CFE0D2 0%, rgba(247, 243, 238, 0) 64%),',
+      '    radial-gradient(70% 50% at 14% 88%, #EFE3D3 0%, rgba(247, 243, 238, 0) 62%) !important;',
+      '  background-attachment: fixed;',
+      '}',
+      'body > div.bg-light-surface, body > div.bg-light-background {',
+      '  background-color: transparent !important;',
+      '}',
+      '#hitch-bokeh-layer {',
+      '  position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden;',
+      '}',
+      '.hitch-bokeh-orb {',
+      '  position: absolute; border-radius: 9999px; filter: blur(44px); opacity: 0.72;',
+      '  will-change: transform;',
+      '}',
+      '.hitch-bokeh-1 { width: 250px; height: 250px; top: 2%; left: 4%; background: radial-gradient(circle, #E6D4BC 0%, rgba(230,212,188,0) 72%); }',
+      '.hitch-bokeh-2 { width: 260px; height: 260px; top: 22%; right: -16px; background: radial-gradient(circle, #CFE0D2 0%, rgba(207,224,210,0) 72%); }',
+      '.hitch-bokeh-3 { width: 280px; height: 280px; top: 52%; left: -24px; background: radial-gradient(circle, #EBCFD7 0%, rgba(235,207,215,0) 72%); }',
+      '.hitch-bokeh-4 { width: 240px; height: 240px; bottom: 4%; right: 6%; background: radial-gradient(circle, #DFC89F 0%, rgba(223,200,159,0) 72%); }',
+      '#hitch-grain-layer {',
+      '  position: fixed; inset: 0; pointer-events: none; z-index: 0; opacity: 0.032;',
+      '  background-image: url("data:image/svg+xml,%3Csvg viewBox=\'0 0 200 200\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cfilter id=\'n\'%3E%3CfeTurbulence type=\'fractalNoise\' baseFrequency=\'0.85\' numOctaves=\'3\' stitchTiles=\'stitch\'/%3E%3C/filter%3E%3Crect width=\'100%25\' height=\'100%25\' filter=\'url(%23n)\'/%3E%3C/svg%3E");',
+      '}',
+      '/* Glass Tier 1: Primary Cards, Top Bar, Bottom Dock, Modals, Logo Plaque */',
+      '.liquid-glass, .liquid-glass-card, .bg-light-surface-container-lowest.rounded-3xl, .bg-light-surface-container-lowest.rounded-2xl {',
+      '  background: linear-gradient(155deg, rgba(255, 252, 248, 0.64) 0%, rgba(255, 252, 248, 0.54) 100%) !important;',
+      '  -webkit-backdrop-filter: blur(36px) saturate(185%);',
+      '  backdrop-filter: blur(36px) saturate(185%);',
+      '  border: 1px solid rgba(255, 255, 255, 0.82) !important;',
+      '  box-shadow: 0 28px 65px -14px rgba(48, 32, 26, 0.18), inset 0 1.5px 0 rgba(255, 255, 255, 0.96), inset 0 -1.5px 0 rgba(124, 154, 132, 0.34) !important;',
+      '  transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 280ms cubic-bezier(0.22, 1, 0.36, 1), border-color 220ms ease;',
+      '}',
+      '/* Top Floating Bar */',
+      'header.liquid-glass-topbar {',
+      '  background: rgba(255, 252, 248, 0.58) !important;',
+      '  -webkit-backdrop-filter: blur(36px) saturate(185%);',
+      '  backdrop-filter: blur(36px) saturate(185%);',
+      '  border: 1px solid rgba(255, 255, 255, 0.82) !important;',
+      '  border-radius: 28px !important;',
+      '  margin: 14px 14px 4px 14px;',
+      '  padding: 10px 14px !important;',
+      '  box-shadow: 0 28px 65px -14px rgba(48, 32, 26, 0.18), inset 0 1.5px 0 rgba(255, 255, 255, 0.96), inset 0 -1.5px 0 rgba(124, 154, 132, 0.34) !important;',
+      '}',
+      '/* Floating Bottom Dock */',
+      '.liquid-glass-nav, nav.fixed, header.sticky, header.fixed {',
+      '  background: rgba(255, 252, 248, 0.58) !important;',
+      '  -webkit-backdrop-filter: blur(36px) saturate(185%);',
+      '  backdrop-filter: blur(36px) saturate(185%);',
+      '  border: 1px solid rgba(255, 255, 255, 0.82) !important;',
+      '  box-shadow: 0 28px 65px -14px rgba(48, 32, 26, 0.18), inset 0 1.5px 0 rgba(255, 255, 255, 0.96), inset 0 -1.5px 0 rgba(124, 154, 132, 0.34) !important;',
+      '}',
+      '.liquid-glass-nav {',
+      '  border-radius: 36px !important;',
+      '  min-height: 68px;',
+      '}',
+      '.liquid-glass-nav a.text-light-primary, nav.fixed a.text-light-primary {',
+      '  background: linear-gradient(145deg, #332B27 0%, #1B211E 54%, #101412 100%) !important;',
+      '  color: #CFE0D2 !important;',
+      '  border-radius: 9999px;',
+      '  padding: 6px 13px;',
+      '  box-shadow: 0 10px 24px rgba(16, 20, 18, 0.28), inset 0 1px 0 rgba(207, 224, 210, 0.34), inset 0 -1px 0 rgba(216, 182, 126, 0.22);',
+      '  transform: scale(1.03);',
+      '}',
+      '.liquid-glass-nav a.text-light-primary svg, nav.fixed a.text-light-primary svg {',
+      '  color: #CFE0D2 !important;',
+      '  stroke: #CFE0D2 !important;',
+      '}',
+      'aside.liquid-glass-sidebar {',
+      '  background: rgba(255, 252, 248, 0.58) !important;',
+      '  -webkit-backdrop-filter: blur(36px) saturate(185%);',
+      '  backdrop-filter: blur(36px) saturate(185%);',
+      '  border: 1px solid rgba(255, 255, 255, 0.82) !important;',
+      '  border-radius: 28px !important;',
+      '  margin: 16px 0 16px 16px;',
+      '  min-height: calc(100vh - 32px) !important;',
+      '  box-shadow: 0 28px 65px -14px rgba(48, 32, 26, 0.18), inset 0 1.5px 0 rgba(255, 255, 255, 0.96), inset 0 -1.5px 0 rgba(124, 154, 132, 0.34) !important;',
+      '}',
+      '/* Glass Tier 2: Chips, Tabs, Secondary Buttons */',
+      '.liquid-glass-pill, [data-theme-toggle] {',
+      '  background: rgba(250, 244, 238, 0.48) !important;',
+      '  -webkit-backdrop-filter: blur(22px) saturate(165%);',
+      '  backdrop-filter: blur(22px) saturate(165%);',
+      '  border: 1px solid rgba(255, 255, 255, 0.78) !important;',
+      '  box-shadow: 0 8px 20px -6px rgba(48, 32, 26, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.92) !important;',
+      '  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 220ms cubic-bezier(0.22, 1, 0.36, 1), background-color 200ms ease;',
+      '}',
+      '[data-theme-toggle] { color: #2F5240 !important; }',
+      '/* Liquid Espresso-Obsidian Metal (Primary CTAs & Active Primary States) */',
+      '.liquid-glass-obsidian, .liquid-glass-gold, .liquid-glass-rose {',
+      '  background-color: #1B211E !important;',
+      '  background: linear-gradient(145deg, #332B27 0%, #1B211E 54%, #101412 100%) !important;',
+      '  -webkit-backdrop-filter: blur(22px) saturate(170%);',
+      '  backdrop-filter: blur(22px) saturate(170%);',
+      '  border: 1px solid rgba(207, 224, 210, 0.28) !important;',
+      '  color: #CFE0D2 !important;',
+      '  box-shadow: 0 14px 32px rgba(16, 20, 18, 0.26), inset 0 1.5px 0 rgba(207, 224, 210, 0.32), inset 0 -1.5px 0 rgba(216, 182, 126, 0.22) !important;',
+      '}',
+      '.liquid-glass-obsidian svg, .liquid-glass-gold svg, .liquid-glass-rose svg {',
+      '  color: #CFE0D2 !important;',
+      '}',
+      '/* Botanical Sage Accent Pill */',
+      '.liquid-glass-sage {',
+      '  background: rgba(221, 232, 223, 0.68) !important;',
+      '  -webkit-backdrop-filter: blur(22px) saturate(170%);',
+      '  backdrop-filter: blur(22px) saturate(170%);',
+      '  border: 1px solid rgba(47, 82, 64, 0.22) !important;',
+      '  color: #2F5240 !important;',
+      '  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85) !important;',
+      '}',
+      '/* Warm Champagne Gold Progress & Conic Bezel */',
+      '.liquid-champagne-gold {',
+      '  background: linear-gradient(90deg, #F6E7CB 0%, #D8B67E 62%, #2F5240 100%) !important;',
+      '}',
+      '.hitch-avatar-bezel {',
+      '  background: conic-gradient(from 140deg, #F7F3EE, #CFE0D2, #D8B67E, #B56E85, #F7F3EE) !important;',
+      '}',
+      '/* Soften borders to warm pearl-taupe hairlines */',
+      '.border-light-outline-variant, .border-light-outline-variant\\/40, .border-light-outline-variant\\/50, .border-light-outline-variant\\/60 {',
+      '  border-color: rgba(217, 207, 198, 0.58) !important;',
+      '}',
+      '.liquid-glass-sheet {',
+      '  background: rgba(255, 252, 248, 0.78) !important;',
+      '  -webkit-backdrop-filter: blur(36px) saturate(185%);',
+      '  backdrop-filter: blur(36px) saturate(185%);',
+      '  border-top: 1px solid rgba(255, 255, 255, 0.90) !important;',
+      '  border-radius: 32px 32px 0 0 !important;',
+      '  box-shadow: 0 -20px 56px rgba(48, 32, 26, 0.18), inset 0 1.5px 0 rgba(255, 255, 255, 0.96) !important;',
+      '}',
+      'button, a.rounded-full, a.rounded-2xl {',
+      '  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 220ms cubic-bezier(0.22, 1, 0.36, 1), background-color 180ms ease, opacity 180ms ease;',
+      '}',
+      'button:active:not(:disabled), a.rounded-full:active, a.rounded-2xl:active {',
+      '  transform: scale(0.97);',
+      '}',
+      'input, select, textarea {',
+      '  -webkit-backdrop-filter: blur(14px);',
+      '  backdrop-filter: blur(14px);',
+      '  transition: border-color 180ms ease, box-shadow 200ms cubic-bezier(0.22, 1, 0.36, 1), background-color 180ms ease;',
+      '}',
+      '@keyframes hitchGlassEnter {',
+      '  0% { opacity: 0; transform: translateY(10px) scale(0.985); }',
+      '  100% { opacity: 1; transform: translateY(0) scale(1); }',
+      '}',
+      '.hitch-glass-enter {',
+      '  animation: hitchGlassEnter 420ms cubic-bezier(0.22, 1, 0.36, 1) both;',
+      '}'
+    ].join('\n');
+    document.head.appendChild(style);
+  }
+
+  function injectBokehLayer() {
+    if (!document.body) return;
+    if (!document.getElementById('hitch-bokeh-layer')) {
+      var layer = document.createElement('div');
+      layer.id = 'hitch-bokeh-layer';
+      layer.setAttribute('aria-hidden', 'true');
+      layer.innerHTML =
+        '<div class="hitch-bokeh-orb hitch-bokeh-1"></div>' +
+        '<div class="hitch-bokeh-orb hitch-bokeh-2"></div>' +
+        '<div class="hitch-bokeh-orb hitch-bokeh-3"></div>' +
+        '<div class="hitch-bokeh-orb hitch-bokeh-4"></div>';
+      document.body.insertBefore(layer, document.body.firstChild);
+    }
+    if (!document.getElementById('hitch-grain-layer')) {
+      var grain = document.createElement('div');
+      grain.id = 'hitch-grain-layer';
+      grain.setAttribute('aria-hidden', 'true');
+      document.body.insertBefore(grain, document.body.firstChild);
+    }
+  }
+
+  function injectDarkStyles() {
+    if (document.getElementById('hitch-dark-mode-styles')) return;
+    var style = document.createElement('style');
+    style.id = 'hitch-dark-mode-styles';
+    style.textContent = [
+      'html.dark, html.dark body {',
+      '  background-color: #12100F !important;',
+      '  background-image: radial-gradient(120% 80% at 15% 0%, rgba(47, 82, 64, 0.28) 0%, rgba(18, 16, 15, 0) 55%), radial-gradient(90% 70% at 90% 20%, rgba(216, 182, 126, 0.14) 0%, rgba(18, 16, 15, 0) 60%) !important;',
+      '  background-attachment: fixed;',
+      '  color: #F7F3EE !important;',
+      '}',
+      'html.dark .bg-light-surface, html.dark .bg-light-background { background-color: #12100F !important; }',
+      'html.dark body > div.bg-light-surface, html.dark body > div.bg-light-background { background-color: transparent !important; }',
+      'html.dark .hitch-bokeh-orb { opacity: 0.22; }',
+      'html.dark .bg-light-surface-container-lowest { background-color: rgba(26, 22, 20, 0.78) !important; }',
+      'html.dark .liquid-glass, html.dark .liquid-glass-card, html.dark .bg-light-surface-container-lowest.rounded-3xl, html.dark .bg-light-surface-container-lowest.rounded-2xl {',
+      '  background: linear-gradient(145deg, rgba(42, 36, 33, 0.76) 0%, rgba(22, 19, 17, 0.70) 100%) !important;',
+      '  border-color: rgba(207, 224, 210, 0.16) !important;',
+      '  box-shadow: 0 24px 56px -14px rgba(0, 0, 0, 0.72), inset 0 1px 1px rgba(247, 243, 238, 0.14), inset 0 -1px 1px rgba(207, 224, 210, 0.08) !important;',
+      '}',
+      'html.dark header.liquid-glass-topbar, html.dark .liquid-glass-nav, html.dark nav.fixed, html.dark header.sticky, html.dark header.fixed, html.dark aside.liquid-glass-sidebar {',
+      '  background: linear-gradient(180deg, rgba(34, 29, 27, 0.84) 0%, rgba(20, 17, 15, 0.78) 100%) !important;',
+      '  border-color: rgba(207, 224, 210, 0.16) !important;',
+      '  box-shadow: 0 20px 44px -10px rgba(0, 0, 0, 0.75), inset 0 1px 0 rgba(247, 243, 238, 0.12) !important;',
+      '}',
+      'html.dark .liquid-glass-nav a.text-light-primary, html.dark nav.fixed a.text-light-primary {',
+      '  background: linear-gradient(135deg, rgba(47, 82, 64, 0.82) 0%, rgba(27, 45, 36, 0.88) 100%) !important;',
+      '  color: #CFE0D2 !important;',
+      '  box-shadow: 0 6px 16px rgba(47, 82, 64, 0.35), inset 0 1px 0 rgba(207, 224, 210, 0.25);',
+      '}',
+      'html.dark .liquid-glass-pill, html.dark [data-theme-toggle] {',
+      '  background: linear-gradient(135deg, rgba(48, 41, 38, 0.82) 0%, rgba(30, 25, 23, 0.74) 100%) !important;',
+      '  border-color: rgba(207, 224, 210, 0.18) !important;',
+      '  color: #CFE0D2 !important;',
+      '  box-shadow: 0 6px 18px -6px rgba(0, 0, 0, 0.55), inset 0 1px 1px rgba(247, 243, 238, 0.12) !important;',
+      '}',
+      'html.dark .bg-light-surface-container-lowest\\/95 { background-color: rgba(26, 22, 20, 0.88) !important; }',
+      'html.dark .bg-light-surface-container-low { background-color: rgba(34, 29, 27, 0.82) !important; }',
+      'html.dark .bg-light-surface-container { background-color: rgba(42, 36, 33, 0.85) !important; }',
+      'html.dark .bg-blush-tint { background-color: rgba(181, 110, 133, 0.24) !important; }',
+      'html.dark .bg-blush-tint\\/60, html.dark .bg-blush-tint\\/80 { background-color: rgba(181, 110, 133, 0.28) !important; }',
+      'html.dark .bg-sage-mist { background-color: rgba(47, 82, 64, 0.32) !important; }',
+      'html.dark .bg-sage-mist\\/70, html.dark .bg-sage-mist\\/80 { background-color: rgba(47, 82, 64, 0.38) !important; }',
+      'html.dark .from-blush-tint { --tw-gradient-from: rgba(181, 110, 133, 0.24) var(--tw-gradient-from-position) !important; --tw-gradient-to: rgba(181, 110, 133, 0) var(--tw-gradient-to-position) !important; --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to) !important; }',
+      'html.dark .from-blush-tint\\/80 { --tw-gradient-from: rgba(181, 110, 133, 0.28) var(--tw-gradient-from-position) !important; }',
+      'html.dark .via-light-surface-container-lowest { --tw-gradient-to: rgba(26, 22, 20, 0) var(--tw-gradient-to-position) !important; --tw-gradient-stops: var(--tw-gradient-from), #1A1614 var(--tw-gradient-via-position), var(--tw-gradient-to) !important; }',
+      'html.dark .to-sage-mist, html.dark .to-sage-mist\\/80 { --tw-gradient-to: rgba(47, 82, 64, 0.36) var(--tw-gradient-to-position) !important; }',
+      'html.dark .text-light-on-surface, html.dark .text-light-on-background, html.dark .text-charcoal-ink { color: #F7F3EE !important; }',
+      'html.dark .text-light-on-surface-variant { color: #C7BDB7 !important; }',
+      'html.dark .text-light-primary { color: #CFE0D2 !important; }',
+      'html.dark .text-light-secondary { color: #D8B67E !important; }',
+      'html.dark .text-on-sage-mist { color: #DDE8DF !important; }',
+      'html.dark .border-light-outline-variant, html.dark .border-light-outline-variant\\/40, html.dark .border-light-outline-variant\\/50, html.dark .border-light-outline-variant\\/60 { border-color: rgba(207, 224, 210, 0.16) !important; }',
+      'html.dark .border-light-primary-container\\/50, html.dark .border-light-primary-container\\/60 { border-color: rgba(207, 224, 210, 0.28) !important; }',
+      'html.dark input, html.dark select, html.dark textarea { background-color: rgba(34, 29, 27, 0.85) !important; color: #F7F3EE !important; border-color: rgba(207, 224, 210, 0.20) !important; }',
+      'html.dark img[src*="hitch-logo-brand"] { filter: brightness(0) invert(1) opacity(0.92); }'
+    ].join('\n');
+    document.head.appendChild(style);
+  }
+
+  function applyTheme(mode) {
+    var isDark = mode === 'dark';
+    document.documentElement.classList.toggle('dark', isDark);
+    try {
+      localStorage.setItem(STORAGE_KEY, isDark ? 'dark' : 'light');
+    } catch (e) {}
+
+    document.querySelectorAll('[data-theme-option]').forEach(function (btn) {
+      var opt = btn.getAttribute('data-theme-option');
+      var active = (isDark && opt === 'dark') || (!isDark && opt === 'light');
+      btn.setAttribute('aria-pressed', String(active));
+      btn.classList.toggle('bg-light-primary-container', active);
+      btn.classList.toggle('text-light-on-primary-container', active);
+      btn.classList.toggle('text-light-on-surface-variant', !active);
+    });
+
+    document.querySelectorAll('[data-theme-icon]').forEach(function (icon) {
+      icon.textContent = isDark ? 'light_mode' : 'dark_mode';
+    });
+    document.querySelectorAll('[data-theme-label]').forEach(function (lbl) {
+      lbl.textContent = isDark ? 'Light' : 'Dark';
+    });
+  }
+
+  function getSavedTheme() {
+    try {
+      var saved = localStorage.getItem(STORAGE_KEY);
+      if (saved === 'dark' || saved === 'light') return saved;
+    } catch (e) {}
+    return 'light';
+  }
+
+  function injectCupidStyles() {
+    if (document.getElementById('hitch-cupid-styles')) return;
+    var style = document.createElement('style');
+    style.id = 'hitch-cupid-styles';
+    style.textContent = [
+      '#hitch-cupid-stage {',
+      '  position: fixed; inset: 0; pointer-events: none; z-index: 9999; overflow: hidden;',
+      '}',
+      '#hitch-cupid-actor {',
+      '  position: absolute; top: 0; left: 0; width: 104px; height: 104px;',
+      '  will-change: transform, opacity; pointer-events: none;',
+      '  filter: drop-shadow(0 14px 24px rgba(48, 32, 22, 0.28)) drop-shadow(0 0 18px rgba(246, 206, 150, 0.35));',
+      '}',
+      '.hitch-cupid-wing-l {',
+      '  transform-origin: 40px 58px;',
+      '  animation: hitchWingL 0.34s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite alternate;',
+      '}',
+      '.hitch-cupid-wing-r {',
+      '  transform-origin: 64px 58px;',
+      '  animation: hitchWingR 0.34s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite alternate;',
+      '}',
+      '@keyframes hitchWingL { from { transform: rotate(-18deg) scaleY(1) scaleX(1); } to { transform: rotate(12deg) scaleY(0.84) scaleX(0.95); } }',
+      '@keyframes hitchWingR { from { transform: rotate(18deg) scaleY(1) scaleX(1); } to { transform: rotate(-12deg) scaleY(0.84) scaleX(0.95); } }',
+      '#hitch-cupid-oops {',
+      '  position: absolute; top: -14px; left: 62px; opacity: 0;',
+      '  background: rgba(255, 252, 248, 0.78); backdrop-filter: blur(14px) saturate(180%); -webkit-backdrop-filter: blur(14px) saturate(180%);',
+      '  border: 1px solid rgba(255, 255, 255, 0.9); border-radius: 9999px;',
+      '  padding: 3px 10px; font-family: "Inter", sans-serif; font-size: 11px; font-weight: 600;',
+      '  color: #5E452A; box-shadow: 0 8px 20px rgba(30, 25, 23, 0.16), inset 0 1px 0 rgba(255,255,255,0.95); white-space: nowrap;',
+      '  transition: opacity 240ms ease, transform 240ms ease;',
+      '}',
+      '.hitch-cupid-arrow {',
+      '  position: absolute; top: 0; left: 0; width: 40px; height: 20px;',
+      '  will-change: transform, opacity; pointer-events: none;',
+      '  filter: drop-shadow(0 6px 10px rgba(60, 35, 28, 0.30));',
+      '}',
+      '.hitch-cupid-mote {',
+      '  position: absolute; top: 0; left: 0; width: 7px; height: 7px; border-radius: 9999px;',
+      '  background: radial-gradient(circle, #FFF8E6 0%, #F4C886 55%, rgba(226, 152, 174, 0) 100%);',
+      '  box-shadow: 0 0 10px rgba(244, 200, 134, 0.75);',
+      '  pointer-events: none; will-change: transform, opacity;',
+      '}',
+      '@media (prefers-reduced-motion: reduce) {',
+      '  #hitch-cupid-stage { display: none !important; }',
+      '}'
+    ].join('\n');
+    document.head.appendChild(style);
+  }
+
+  function initCupidAnimation() {
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (document.getElementById('hitch-cupid-stage')) return;
+
+    injectCupidStyles();
+
+    var stage = document.createElement('div');
+    stage.id = 'hitch-cupid-stage';
+    stage.setAttribute('aria-hidden', 'true');
+
+    var arrowSvg =
+      '<svg viewBox="0 0 44 20" width="40" height="18" fill="none">' +
+        '<defs>' +
+          '<linearGradient id="arrowShaft" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#C98D5B"/><stop offset="50%" stop-color="#F1D3A3"/><stop offset="100%" stop-color="#A86D42"/></linearGradient>' +
+          '<linearGradient id="arrowHeart" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FFC2D1"/><stop offset="50%" stop-color="#E56B8C"/><stop offset="100%" stop-color="#9E2B4B"/></linearGradient>' +
+        '</defs>' +
+        '<path d="M2 6.5 L9 10 L2 13.5 L5.5 10 Z" fill="#FFF7F2" stroke="#D7B299" stroke-width="0.6"/>' +
+        '<path d="M6 7.5 L11 10 L6 12.5" stroke="#E5B7C4" stroke-width="0.9" stroke-linecap="round"/>' +
+        '<line x1="6" y1="10" x2="32" y2="10" stroke="url(#arrowShaft)" stroke-width="2.2" stroke-linecap="round"/>' +
+        '<path d="M31 10 C31 6.4 34.8 4.8 37.2 7.2 C39.6 4.8 42.2 6.8 40.6 10 C39 13 35.6 14.6 34.2 15.4 C32.8 14.6 31 13 31 10 Z" fill="url(#arrowHeart)" stroke="#9E2B4B" stroke-width="0.6"/>' +
+        '<ellipse cx="34.8" cy="7.5" rx="1.2" ry="0.7" fill="#FFFFFF" fill-opacity="0.65"/>' +
+      '</svg>';
+
+    var actor = document.createElement('div');
+    actor.id = 'hitch-cupid-actor';
+    actor.style.display = 'none';
+    actor.innerHTML =
+      '<div id="hitch-cupid-oops">Oops!</div>' +
+      '<svg viewBox="0 0 116 120" width="104" height="104" fill="none">' +
+        '<defs>' +
+          '<radialGradient id="cupidHalo" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FFF2D6" stop-opacity="0.48"/><stop offset="65%" stop-color="#F7C5D0" stop-opacity="0.16"/><stop offset="100%" stop-color="#FFF2D6" stop-opacity="0"/></radialGradient>' +
+          '<radialGradient id="cupidSkin" cx="40%" cy="32%" r="68%"><stop offset="0%" stop-color="#FFF0E6"/><stop offset="55%" stop-color="#F9D5C1"/><stop offset="100%" stop-color="#E4AC91"/></radialGradient>' +
+          '<radialGradient id="cupidHair" cx="42%" cy="28%" r="72%"><stop offset="0%" stop-color="#FFF0B8"/><stop offset="55%" stop-color="#E6B24C"/><stop offset="100%" stop-color="#9E6E1E"/></radialGradient>' +
+          '<linearGradient id="cupidGold" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FFF6C4"/><stop offset="45%" stop-color="#D7A742"/><stop offset="100%" stop-color="#8A5E14"/></linearGradient>' +
+          '<linearGradient id="cupidFeather" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="65%" stop-color="#F3F5FA"/><stop offset="100%" stop-color="#D6DEE8"/></linearGradient>' +
+          '<linearGradient id="cupidCloud" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/><stop offset="65%" stop-color="#EFF4FA" stop-opacity="0.92"/><stop offset="100%" stop-color="#C9DAEE" stop-opacity="0.88"/></linearGradient>' +
+          '<linearGradient id="cupidSilk" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="60%" stop-color="#F4ECE8"/><stop offset="100%" stop-color="#D9C7BE"/></linearGradient>' +
+          '<linearGradient id="cupidBow" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#F4D284"/><stop offset="50%" stop-color="#B97B35"/><stop offset="100%" stop-color="#7A4B1C"/></linearGradient>' +
+        '</defs>' +
+        '<circle cx="56" cy="56" r="52" fill="url(#cupidHalo)"/>' +
+        '<!-- Volumetric Cumulus Cloud -->' +
+        '<path d="M22 103 C15 103, 12 95, 19 90 C21 82, 31 79, 38 83 C45 76, 60 76, 66 83 C74 80, 83 84, 82 92 C87 95, 84 103, 76 103 C67 107, 32 107, 22 103 Z" fill="url(#cupidCloud)" stroke="#D9E4F0" stroke-width="1"/>' +
+        '<!-- Layered Realistic Feathered Wings -->' +
+        '<g class="hitch-cupid-wing-l">' +
+          '<path d="M42 61 C22 42, 6 48, 12 60 C8 65, 14 70, 22 68 C21 73, 28 75, 36 70 C37 73, 41 72, 43 67 Z" fill="url(#cupidFeather)" stroke="#CFD8E4" stroke-width="0.9"/>' +
+          '<path d="M39 62 C25 50, 14 54, 18 62 C22 66, 29 66, 37 64" stroke="#DCE3EE" stroke-width="0.9" fill="none"/>' +
+          '<path d="M37 65 C27 59, 20 62, 24 67" stroke="#DCE3EE" stroke-width="0.8" fill="none"/>' +
+        '</g>' +
+        '<g class="hitch-cupid-wing-r">' +
+          '<path d="M68 61 C88 43, 102 49, 96 61 C99 66, 93 71, 85 69 C85 73, 78 75, 71 70 C69 72, 66 71, 65 66 Z" fill="url(#cupidFeather)" stroke="#CFD8E4" stroke-width="0.9"/>' +
+          '<path d="M70 62 C83 51, 93 55, 89 62 C85 66, 78 66, 71 64" stroke="#DCE3EE" stroke-width="0.9" fill="none"/>' +
+          '<path d="M72 65 C81 60, 88 63, 84 67" stroke="#DCE3EE" stroke-width="0.8" fill="none"/>' +
+        '</g>' +
+        '<!-- Sculpted Legs & Silk Drape -->' +
+        '<path d="M46 79 C44 85, 42 90, 41 93" stroke="url(#cupidSkin)" stroke-width="5.4" stroke-linecap="round"/>' +
+        '<path d="M59 79 L59 94" stroke="url(#cupidSkin)" stroke-width="5.4" stroke-linecap="round"/>' +
+        '<path d="M40 68 L65 68 L72 82 C66 85, 60 82, 53 84 C46 85, 39 84, 34 81 Z" fill="url(#cupidSilk)" stroke="#D4C7C0" stroke-width="0.9"/>' +
+        '<path d="M45 70 L43 82 M53 70 L53 83 M61 70 L64 82" stroke="#CBB9B0" stroke-width="0.9" stroke-linecap="round"/>' +
+        '<!-- Torso & Brushed Gold Sash -->' +
+        '<path d="M43 56 C42 62, 42 68, 43 69 L63 69 C64 67, 64 61, 62 56 Z" fill="url(#cupidSkin)"/>' +
+        '<path d="M45 56 Q52 62 57 68" stroke="url(#cupidGold)" stroke-width="2.5" stroke-linecap="round"/>' +
+        '<!-- Back Hair Curls -->' +
+        '<circle cx="35" cy="41" r="8.2" fill="url(#cupidHair)" stroke="#B68228" stroke-width="0.7"/>' +
+        '<circle cx="40" cy="48" r="7" fill="url(#cupidHair)" stroke="#B68228" stroke-width="0.7"/>' +
+        '<circle cx="71" cy="41" r="7.8" fill="url(#cupidHair)" stroke="#B68228" stroke-width="0.7"/>' +
+        '<!-- Sculpted Head & Realistic Eyes -->' +
+        '<ellipse cx="54" cy="39" rx="19" ry="17" fill="url(#cupidSkin)" stroke="#DDA489" stroke-width="0.8"/>' +
+        '<ellipse cx="47" cy="41" rx="3.3" ry="3.7" fill="#3B2115"/>' +
+        '<ellipse cx="62" cy="41" rx="3.3" ry="3.7" fill="#3B2115"/>' +
+        '<circle cx="45.8" cy="39.6" r="1.25" fill="#FFFFFF"/>' +
+        '<circle cx="60.8" cy="39.6" r="1.25" fill="#FFFFFF"/>' +
+        '<circle cx="48.2" cy="42.4" r="0.6" fill="#FFFFFF" fill-opacity="0.8"/>' +
+        '<circle cx="63.2" cy="42.4" r="0.6" fill="#FFFFFF" fill-opacity="0.8"/>' +
+        '<ellipse cx="41" cy="45" rx="3.6" ry="2" fill="#EE8798" fill-opacity="0.45"/>' +
+        '<ellipse cx="67" cy="45" rx="3.6" ry="2" fill="#EE8798" fill-opacity="0.45"/>' +
+        '<path d="M51.8 46.2 Q54.2 48.2 56.6 46.2" stroke="#9C604B" stroke-width="1.25" stroke-linecap="round"/>' +
+        '<!-- Silky Golden Curls + Specular Highlight -->' +
+        '<path d="M34 34 C32 20, 44 13, 55 14 C67 13, 75 22, 73 35 C70 29, 65 26, 60 30 C56 25, 49 26, 46 31 C41 27, 37 29, 34 34 Z" fill="url(#cupidHair)" stroke="#B68228" stroke-width="0.7"/>' +
+        '<path d="M47 23 C50 27, 47 31, 43 29 M58 22 C61 26, 58 30, 54 28" stroke="#FFF4C8" stroke-width="1" stroke-linecap="round" stroke-opacity="0.75"/>' +
+        '<!-- Metallic Laurel Crown -->' +
+        '<path d="M34 28 Q54 18 73 28" stroke="url(#cupidGold)" stroke-width="1.8" fill="none"/>' +
+        '<ellipse cx="39" cy="25" rx="3.6" ry="1.8" transform="rotate(-28 39 25)" fill="url(#cupidGold)" stroke="#7A5212" stroke-width="0.5"/>' +
+        '<ellipse cx="46" cy="22" rx="3.8" ry="1.9" transform="rotate(-14 46 22)" fill="url(#cupidGold)" stroke="#7A5212" stroke-width="0.5"/>' +
+        '<ellipse cx="54" cy="21" rx="3.8" ry="1.9" fill="url(#cupidGold)" stroke="#7A5212" stroke-width="0.5"/>' +
+        '<ellipse cx="62" cy="22" rx="3.8" ry="1.9" transform="rotate(14 62 22)" fill="url(#cupidGold)" stroke="#7A5212" stroke-width="0.5"/>' +
+        '<ellipse cx="69" cy="25" rx="3.6" ry="1.8" transform="rotate(28 69 25)" fill="url(#cupidGold)" stroke="#7A5212" stroke-width="0.5"/>' +
+        '<!-- Recurve Golden Bow & Feathered Rose Arrow -->' +
+        '<path d="M80 42 C91 51, 91 71, 80 80" stroke="url(#cupidBow)" stroke-width="3.2" stroke-linecap="round" fill="none"/>' +
+        '<circle cx="80" cy="42" r="2.2" fill="url(#cupidGold)"/>' +
+        '<circle cx="80" cy="80" r="2.2" fill="url(#cupidGold)"/>' +
+        '<line x1="80" y1="43" x2="62" y2="61" stroke="#EAEFF7" stroke-width="1.1"/>' +
+        '<line x1="80" y1="79" x2="62" y2="61" stroke="#EAEFF7" stroke-width="1.1"/>' +
+        '<line x1="62" y1="61" x2="91" y2="61" stroke="#C98D5B" stroke-width="2.4" stroke-linecap="round"/>' +
+        '<path d="M58 58 L64 61 L58 64 L60.5 61 Z" fill="#FFF7F2" stroke="#D7B299" stroke-width="0.6"/>' +
+        '<path d="M90 61 C90 57.5 94 56 96 58.5 C98 56 100.5 58 99 61 C97.5 64 94 65.8 92.8 66.5 C91.6 65.8 90 64 90 61 Z" fill="#E56B8C" stroke="#9E2B4B" stroke-width="0.7"/>' +
+        '<!-- Sculpted Hands -->' +
+        '<path d="M60 60 L65 61" stroke="url(#cupidSkin)" stroke-width="4.2" stroke-linecap="round"/>' +
+        '<circle cx="65" cy="61" r="2.6" fill="url(#cupidSkin)"/>' +
+        '<circle cx="87" cy="61" r="2.6" fill="url(#cupidSkin)"/>' +
+      '</svg>';
+
+    var shotArrow = document.createElement('div');
+    shotArrow.className = 'hitch-cupid-arrow';
+    shotArrow.style.display = 'none';
+    shotArrow.innerHTML = arrowSvg;
+
+    var motes = [0, 1, 2, 3, 4, 5].map(function () {
+      var m = document.createElement('div');
+      m.className = 'hitch-cupid-mote';
+      m.style.display = 'none';
+      stage.appendChild(m);
+      return m;
+    });
+
+    var droppedArrows = [0, 1, 2].map(function () {
+      var el = document.createElement('div');
+      el.className = 'hitch-cupid-arrow';
+      el.style.display = 'none';
+      el.innerHTML = arrowSvg;
+      stage.appendChild(el);
+      return el;
+    });
+
+    stage.appendChild(shotArrow);
+    stage.appendChild(actor);
+    document.body.appendChild(stage);
+
+    var oopsEl = document.getElementById('hitch-cupid-oops');
+    var running = false;
+
+    function easeInOut(t) {
+      return t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+    }
+
+    function lerp(a, b, t) {
+      return a + (b - a) * t;
+    }
+
+    function playCupidCycle() {
+      if (running) return;
+      running = true;
+
+      var w = window.innerWidth || 390;
+      var h = window.innerHeight || 844;
+      var floorY = Math.max(220, h - 108);
+      var landX = Math.min(w - 110, Math.max(120, w * 0.62));
+      var dropOffsets = [-34, 4, 38];
+      var dropAngles = [-18, 12, -8];
+
+      actor.style.display = 'block';
+      shotArrow.style.display = 'none';
+      motes.forEach(function (m) { m.style.display = 'none'; });
+      if (oopsEl) oopsEl.style.opacity = '0';
+      droppedArrows.forEach(function (a) { a.style.display = 'none'; a.style.opacity = '1'; });
+
+      var startTime = null;
+      var TOTAL_MS = 13200;
+
+      function tick(ts) {
+        if (!startTime) startTime = ts;
+        var elapsed = ts - startTime;
+
+        if (elapsed >= TOTAL_MS) {
+          actor.style.display = 'none';
+          shotArrow.style.display = 'none';
+          motes.forEach(function (m) { m.style.display = 'none'; });
+          droppedArrows.forEach(function (a) { a.style.display = 'none'; });
+          running = false;
+          return;
+        }
+
+        var x = 0, y = 0, rot = 0, scaleX = 1, scaleY = 1, op = 1;
+
+        if (elapsed < 4200) {
+          // Phase 1: Fly smoothly across screen & shoot feathered heart arrow
+          var p = elapsed / 4200;
+          x = lerp(-96, w * 0.72, easeInOut(p));
+          y = h * 0.20 + Math.sin(p * Math.PI * 2.2) * 24;
+          rot = Math.cos(p * Math.PI * 2.2) * 5 + 5;
+
+          // Trailing golden-rose stardust motes behind Cupid
+          motes.forEach(function (m, idx) {
+            var lag = idx * 0.045;
+            var mp = Math.max(0, p - lag);
+            var mx = lerp(-96, w * 0.72, easeInOut(mp)) + 16;
+            var my = h * 0.20 + Math.sin(mp * Math.PI * 2.2) * 24 + 46 + Math.sin(elapsed * 0.008 + idx) * 6;
+            m.style.display = 'block';
+            m.style.transform = 'translate3d(' + mx + 'px,' + my + 'px,0) scale(' + (1 - idx * 0.12) + ')';
+            m.style.opacity = String(Math.max(0, 0.85 - idx * 0.13) * (p > 0.9 ? (1 - p) * 10 : 1));
+          });
+
+          if (elapsed >= 1500 && elapsed <= 3200) {
+            var sp = (elapsed - 1500) / 1700;
+            shotArrow.style.display = 'block';
+            var sx = lerp(x + 54, Math.min(w + 48, x + 260), sp);
+            var sy = lerp(y + 32, y - 48, sp) + Math.sin(sp * Math.PI) * -28;
+            shotArrow.style.transform = 'translate3d(' + sx + 'px,' + sy + 'px,0) rotate(' + (-16 + sp * 10) + 'deg)';
+            shotArrow.style.opacity = sp > 0.8 ? String((1 - sp) * 5) : '1';
+          } else {
+            shotArrow.style.display = 'none';
+          }
+        } else if (elapsed < 5800) {
+          // Phase 2: Gently land & drop 3 arrows onto the floor
+          shotArrow.style.display = 'none';
+          motes.forEach(function (m) { m.style.display = 'none'; });
+          var p2 = (elapsed - 4200) / 1600;
+          var e2 = easeInOut(p2);
+          x = lerp(w * 0.72, landX, e2);
+          y = lerp(h * 0.20, floorY - 38, e2);
+          rot = lerp(8, 0, e2);
+          if (p2 > 0.78) {
+            var bounce = Math.sin(((p2 - 0.78) / 0.22) * Math.PI);
+            scaleY = 1 - bounce * 0.08;
+            scaleX = 1 + bounce * 0.06;
+          }
+
+          if (elapsed > 5000) {
+            var dp = Math.min(1, (elapsed - 5000) / 600);
+            if (oopsEl) oopsEl.style.opacity = '1';
+            droppedArrows.forEach(function (a, idx) {
+              a.style.display = 'block';
+              var ax = landX + dropOffsets[idx] * dp + 18;
+              var ay = lerp(floorY - 22, floorY + 22, easeInOut(dp)) - Math.sin(dp * Math.PI) * (14 + idx * 4);
+              a.style.transform = 'translate3d(' + ax + 'px,' + ay + 'px,0) rotate(' + dropAngles[idx] + 'deg)';
+            });
+          }
+        } else if (elapsed < 10200) {
+          // Phase 3: Funny & adorable arrow pickup
+          var p3 = elapsed - 5800;
+          if (oopsEl) oopsEl.style.opacity = p3 < 1000 ? '1' : '0';
+
+          var step = Math.min(2, Math.floor(p3 / 1400));
+          var sp3 = (p3 % 1400) / 1400;
+          var targetX = landX + dropOffsets[step];
+          var prevX = step === 0 ? landX : landX + dropOffsets[step - 1];
+          var hop = Math.sin(Math.min(1, sp3 * 2) * Math.PI) * 14;
+
+          x = lerp(prevX, targetX, Math.min(1, sp3 * 1.8));
+          y = floorY - 38 - hop;
+
+          // Bend forward comically to scoop each arrow
+          if (sp3 > 0.45 && sp3 < 0.88) {
+            var bend = Math.sin(((sp3 - 0.45) / 0.43) * Math.PI);
+            rot = bend * 24 * (step % 2 === 0 ? 1 : -1);
+            y += bend * 10;
+            scaleY = 1 - bend * 0.08;
+          }
+
+          // Hide collected arrows one by one
+          droppedArrows.forEach(function (a, idx) {
+            if (idx < step || (idx === step && sp3 > 0.72)) {
+              a.style.display = 'none';
+            } else {
+              a.style.display = 'block';
+              var ax = landX + dropOffsets[idx] + 18;
+              var ay = floorY + 22;
+              a.style.transform = 'translate3d(' + ax + 'px,' + ay + 'px,0) rotate(' + dropAngles[idx] + 'deg)';
+            }
+          });
+
+          // Cute happy spin at the very end of pickup
+          if (p3 > 4100) {
+            var spinP = (p3 - 4100) / 300;
+            rot = spinP * 360;
+          }
+        } else {
+          // Phase 4: Fly away gracefully
+          if (oopsEl) oopsEl.style.opacity = '0';
+          droppedArrows.forEach(function (a) { a.style.display = 'none'; });
+          var p4 = (elapsed - 10200) / 3000;
+          var e4 = easeInOut(p4);
+          x = lerp(landX + dropOffsets[2], w + 100, e4);
+          y = lerp(floorY - 38, h * 0.14, e4) - Math.sin(p4 * Math.PI) * 32;
+          rot = -10 + p4 * 16;
+          if (p4 > 0.85) op = (1 - p4) / 0.15;
+        }
+
+        actor.style.opacity = String(op);
+        actor.style.transform = 'translate3d(' + x + 'px,' + y + 'px,0) rotate(' + rot + 'deg) scale(' + scaleX + ',' + scaleY + ')';
+        requestAnimationFrame(tick);
+      }
+
+      requestAnimationFrame(tick);
+    }
+
+    window.hitchPlayCupid = playCupidCycle;
+    setTimeout(playCupidCycle, 2200);
+    setInterval(playCupidCycle, 300000);
+  }
+
+  injectLiquidGlassStyles();
+  injectDarkStyles();
+  applyTheme(getSavedTheme());
+
+  window.hitchSetTheme = applyTheme;
+  window.hitchToggleTheme = function () {
+    var isDark = document.documentElement.classList.contains('dark');
+    applyTheme(isDark ? 'light' : 'dark');
+  };
+
+  document.addEventListener('DOMContentLoaded', function () {
+    injectBokehLayer();
+    applyTheme(getSavedTheme());
+    initCupidAnimation();
+    document.querySelectorAll('[data-theme-toggle]').forEach(function (btn) {
+      btn.addEventListener('click', window.hitchToggleTheme);
+    });
+    document.querySelectorAll('[data-theme-option]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        applyTheme(btn.getAttribute('data-theme-option'));
+      });
+    });
+  });
+})();
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-screen w-full grid grid-cols-1 lg:grid-cols-[260px_1fr]">
+
+    <!-- Admin Sidebar -->
+    <aside class="liquid-glass-sidebar min-h-screen p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xl">
+        <div class="flex items-center justify-between">
+          <a href="../landing-splash/LandingSplash.html" aria-label="Hitch home" class="inline-flex items-center">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDYDS4_et5UvElG0l_cbvRzdK4Q-bHQQW8GqfZFgE5yrpTTcFvrhaBz7rN9Lch3ZoVc2-iUUSpYdtbaa4sfpIhisPGQgTcZMLXcaSBD3gkN7LSUMEL38hwEqQZEbMu7CxOM47nj6CY_ZcdA5S6ynF7xmXO2uaHIqudeEtVchO3pxKCrJrkVORX1VMryhLdS3jdbcmo034Kw6jYm-_2aig3MavSfccmTSeYnxHbBlyfP91Vl3fnF0xS9uzzL" alt="Hitch — Every Moment Matters" class="h-10 w-auto object-contain" data-stitch-original-src="647a66095d3a56f2===../../uploads/hitch_logo_transparent-903153.png">
+          </a>
+          <span class="rounded-full bg-blush-tint text-light-primary px-2.5 py-0.5 font-label text-label-sm" data-design-text-token="label-sm">Admin</span>
+        </div>
+
+        <nav aria-label="Admin navigation" class="flex flex-col gap-gutter-xs">
+          <a href="#dashboard" data-admin-tab="dashboard" aria-current="page" class="admin-nav-link flex items-center gap-gutter-sm rounded-2xl bg-blush-tint text-light-primary px-4 py-3 font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">dashboard</span>
+            <span data-design-text-token="label-lg">Dashboard</span>
+          </a>
+          <a href="#members" data-admin-tab="members" class="admin-nav-link flex items-center gap-gutter-sm rounded-2xl text-light-on-surface-variant hover:bg-light-surface-container-low/60 px-4 py-3 font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md">group</span>
+            <span data-design-text-token="label-lg">Members</span>
+          </a>
+          <a href="#reports" data-admin-tab="reports" class="admin-nav-link flex items-center justify-between rounded-2xl text-light-on-surface-variant hover:bg-light-surface-container-low/60 px-4 py-3 font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md">flag</span>
+              <span data-design-text-token="label-lg">Reports</span>
+            </span>
+            <span class="rounded-full bg-light-primary-container text-light-on-primary-container px-2 py-0.5 font-label text-label-sm tabular-nums" data-design-text-token="label-sm">3</span>
+          </a>
+          <a href="../admin-payments/AdminPayments.html" class="flex items-center gap-gutter-sm rounded-2xl text-light-on-surface-variant hover:bg-light-surface-container-low/60 px-4 py-3 font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md">payments</span>
+            <span data-design-text-token="label-lg">Payments</span>
+          </a>
+          <a href="#feedbacks" data-admin-tab="feedbacks" class="admin-nav-link flex items-center gap-gutter-sm rounded-2xl text-light-on-surface-variant hover:bg-light-surface-container-low/60 px-4 py-3 font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md">reviews</span>
+            <span data-design-text-token="label-lg">Customer Feedback</span>
+          </a>
+          <a href="#prompts" data-admin-tab="prompts" class="admin-nav-link flex items-center gap-gutter-sm rounded-2xl text-light-on-surface-variant hover:bg-light-surface-container-low/60 px-4 py-3 font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md">spa</span>
+            <span data-design-text-token="label-lg">AI Coach Prompts</span>
+          </a>
+          <a href="#dashboard" data-admin-tab="dashboard" class="flex items-center gap-gutter-sm rounded-2xl text-light-on-surface-variant hover:bg-light-surface-container-low/60 px-4 py-3 font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md">history</span>
+            <span data-design-text-token="label-lg">Activity Log</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Admin Profile & Support Footer -->
+      <div class="flex flex-col gap-gutter-sm">
+        <a href="https://wa.me/94766547997" target="_blank" rel="noopener noreferrer" class="rounded-2xl bg-sage-mist/70 border border-light-outline-variant/40 px-gutter-md py-2.5 flex items-center justify-between gap-2 transition-colors duration-state-change hover:bg-sage-mist">
+          <div class="flex items-center gap-2 min-w-0">
+            <span class="material-symbols-outlined text-title-md text-light-secondary shrink-0">chat</span>
+            <div class="flex flex-col min-w-0">
+              <span class="font-label text-label-sm text-on-sage-mist" data-design-text-token="label-sm">WhatsApp Support</span>
+              <span class="font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">076 654 7997</span>
+            </div>
+          </div>
+          <span class="material-symbols-outlined text-label-lg text-light-secondary shrink-0">open_in_new</span>
+        </a>
+        <div class="liquid-glass-card rounded-2xl p-gutter-md flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDS3DhHMY41ni0DBF41o6T7qt-zV6GFmXBLWGeN0lrdNCVmaSVl3VvkPHs_dAYCrklAFB5uhTdbTY-7mwqLcwoxbBDJG2HdR07BBebyAGX_pqkV5Mx4Rc2Jaa33AnD9yIQZiPdYwVW5WAMhXl-882ZzUAOknY3YGuxd0TS-ByT3cC8oX8Bm0SsKxcqGKVr1MaSWdUyArfI1n9Ccsd_0SxAKgRm7iRA3XjjDLMgFIjKwyU1bzFSgLMl4Xg" alt="Admin avatar" class="w-10 h-10 rounded-full object-cover shrink-0" data-stitch-original-src="00e94b94d3cd1895===../../images/profile_claire.jpg">
+            <div class="flex flex-col min-w-0">
+              <span class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Claire B.</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Operations Lead</span>
+            </div>
+          </div>
+          <a href="../admin-login/AdminLogin.html" aria-label="Sign out" class="text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md">logout</span>
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Admin Workspace -->
+    <main class="p-gutter-xl flex flex-col gap-gutter-xl bg-light-surface">
+
+      <div id="admin-view-dashboard" data-admin-view="dashboard" class="flex flex-col gap-gutter-xl">
+      <!-- Top Header -->
+      <header class="flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-1">
+          <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Dashboard</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Member growth, identity verifications, and safety moderation across Hitch.
+          </p>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" data-theme-toggle aria-label="Toggle light or dark mode" class="liquid-glass-pill inline-flex items-center gap-1.5 rounded-full px-3.5 py-2 transition-colors duration-state-change hover:bg-blush-tint focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span data-theme-icon class="material-symbols-outlined text-title-md text-light-on-surface">dark_mode</span>
+            <span data-theme-label class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Dark</span>
+          </button>
+          <span class="inline-flex items-center gap-1.5 rounded-full bg-sage-mist text-on-sage-mist px-4 py-2 font-label text-label-md">
+            <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;">verified_user</span>
+            <span data-design-text-token="label-md">All systems healthy</span>
+          </span>
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="liquid-glass-gold inline-flex items-center justify-center gap-gutter-xs rounded-full px-gutter-lg py-2.5 transition-transform duration-state-change ease-state-change hover:scale-[1.02] active:scale-[0.98]">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Export Report</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- KPI Cards Grid -->
+      <section aria-label="Key metrics" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-gutter-md items-stretch">
+        <article class="liquid-glass-card h-full rounded-3xl p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Total Members</span>
+            <span class="rounded-full bg-sage-mist text-on-sage-mist px-2.5 py-0.5 font-label text-label-sm tabular-nums" data-design-text-token="label-sm">+12%</span>
+          </div>
+          <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">1,248</p>
+        </article>
+
+        <article class="liquid-glass-card h-full rounded-3xl p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Active Today</span>
+            <span class="rounded-full bg-sage-mist text-on-sage-mist px-2.5 py-0.5 font-label text-label-sm tabular-nums" data-design-text-token="label-sm">25%</span>
+          </div>
+          <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">312</p>
+        </article>
+
+        <article class="liquid-glass-card h-full rounded-3xl p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Mutual Matches</span>
+            <span class="rounded-full bg-blush-tint text-light-primary px-2.5 py-0.5 font-label text-label-sm tabular-nums" data-design-text-token="label-sm">+18</span>
+          </div>
+          <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">486</p>
+        </article>
+
+        <article class="liquid-glass-card h-full rounded-3xl p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Open Reports</span>
+            <span class="rounded-full bg-blush-tint text-light-primary px-2.5 py-0.5 font-label text-label-sm" data-design-text-token="label-sm">Needs review</span>
+          </div>
+          <p class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">3</p>
+        </article>
+      </section>
+
+      <!-- Charts & Pending Approvals -->
+      <section class="grid grid-cols-1 xl:grid-cols-2 gap-gutter-lg items-stretch">
+        <!-- Daily Signups Bar Chart -->
+        <article class="liquid-glass-card h-full rounded-3xl p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+          <div class="flex items-center justify-between">
+            <div>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Daily Signups</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Last 7 days · Verified profiles</p>
+            </div>
+            <span class="font-label text-label-md text-light-secondary tabular-nums" data-design-text-token="label-md">194 total</span>
+          </div>
+
+          <div class="grid grid-cols-7 items-end gap-gutter-sm h-44 pt-4">
+            <div class="flex flex-col items-center gap-2 h-full justify-end">
+              <div class="w-full rounded-t-lg bg-blush-tint h-20"></div>
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Mon</span>
+            </div>
+            <div class="flex flex-col items-center gap-2 h-full justify-end">
+              <div class="w-full rounded-t-lg bg-blush-pill h-28"></div>
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Tue</span>
+            </div>
+            <div class="flex flex-col items-center gap-2 h-full justify-end">
+              <div class="w-full rounded-t-lg bg-blush-tint h-24"></div>
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Wed</span>
+            </div>
+            <div class="flex flex-col items-center gap-2 h-full justify-end">
+              <div class="w-full rounded-t-lg bg-light-primary-container h-32"></div>
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Thu</span>
+            </div>
+            <div class="flex flex-col items-center gap-2 h-full justify-end">
+              <div class="w-full rounded-t-lg bg-blush-pill h-28"></div>
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Fri</span>
+            </div>
+            <div class="flex flex-col items-center gap-2 h-full justify-end">
+              <div class="w-full rounded-t-lg bg-light-primary-container h-36"></div>
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Sat</span>
+            </div>
+            <div class="flex flex-col items-center gap-2 h-full justify-end">
+              <div class="w-full rounded-t-lg bg-sage-mist h-32 border border-sage-leaf/40"></div>
+              <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Sun</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Pending Verifications & Bank Transfers -->
+        <article class="liquid-glass-card h-full rounded-3xl p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <div>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Pending Approvals</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Identity checks &amp; membership transfers</p>
+            </div>
+            <span class="rounded-full bg-blush-tint text-light-primary px-3 py-1 font-label text-label-sm tabular-nums" data-design-text-token="label-sm">2 waiting</span>
+          </div>
+
+          <div class="flex flex-col divide-y divide-light-outline-variant/40">
+            <div class="py-3 flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA1_ZUSmUMTijAJhg8F8h3dWFdiWW72IbACqRYQBeQTRI57nUrSjmMbz7ZG41YSBqBqexRYpyBumCLcMC1Rd-FVw_-i23g5XODeT7lAKzg6pVL-KXmdBmhV_G-sIecXcmgXWNxVLCCrxU8FCcT6q46maLgne2QHGIjS2W-h-j4YWBA3E0dnpfta19fWXhvBJcv-_aViyR59tg2vNFPrl8BahQ5rPgT1c0BWQ7B6EknsO5OTTecD7Ib-" alt="Julian" class="w-10 h-10 rounded-full object-cover" data-stitch-original-src="6021fb415f4514a4===../../images/profile_julian.jpg">
+                <div>
+                  <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Julian M. · Pro Upgrade</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Bank transfer ref #HT-8841</p>
+                </div>
+              </div>
+              <button type="button" class="rounded-full bg-sage-mist text-on-sage-mist px-4 py-1.5 font-label text-label-md">
+                <span data-design-text-token="label-md">Approve</span>
+              </button>
+            </div>
+
+            <div class="py-3 flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrALXzbzrQHDY3PrIg2mO7UIBaFisLwO0G46NwjWZinbbddpwJKCNpSKyD9qCteQ9jF8f97dnP3gZu77xfrNrIoZAA1y9sO7WEWKBa6MXjHY2SXisYQGYVJVPyN0Af3es-oXWuE5KFodRTdzK8TKlYvveQ0hgOPYR3eBAOuNWHNd4BWohPpu4jXTp8sAmdJpJG4jAzorijyfhMKPO0JJ2ZkHuJbXm13_0qb4vFrvKLEphivRnHPD" alt="Maya" class="w-10 h-10 rounded-full object-cover" data-stitch-original-src="6bfe27f3978cfaf7===../../images/avatar_maya.jpg">
+                <div>
+                  <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Maya R. · ID Verification</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Passport &amp; selfie match 99%</p>
+                </div>
+              </div>
+              <button type="button" class="rounded-full bg-sage-mist text-on-sage-mist px-4 py-1.5 font-label text-label-md">
+                <span data-design-text-token="label-md">Verify</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Recent Moderation & Activity Table -->
+      <section class="liquid-glass-card rounded-3xl p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Recent Activity</h2>
+          <a href="#" class="font-label text-label-md text-light-primary underline underline-offset-4" data-design-text-token="label-md">View full log</a>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-light-outline-variant/50">
+                <th class="py-3 pr-4 font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Member</th>
+                <th class="py-3 pr-4 font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Action</th>
+                <th class="py-3 pr-4 font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Status</th>
+                <th class="py-3 font-label text-label-md text-light-on-surface-variant text-right" data-design-text-token="label-md">Time</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-light-outline-variant/30">
+              <tr>
+                <td class="py-3.5 pr-4 font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Elena V.</td>
+                <td class="py-3.5 pr-4 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Profile verified &amp; badge issued</td>
+                <td class="py-3.5 pr-4">
+                  <span class="rounded-full bg-sage-mist text-on-sage-mist px-3 py-1 font-label text-label-sm" data-design-text-token="label-sm">Completed</span>
+                </td>
+                <td class="py-3.5 font-label text-label-sm text-light-on-surface-variant text-right tabular-nums" data-design-text-token="label-sm">10:15 AM</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 pr-4 font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Marcus T.</td>
+                <td class="py-3.5 pr-4 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Flagged message reviewed</td>
+                <td class="py-3.5 pr-4">
+                  <span class="rounded-full bg-blush-tint text-light-primary px-3 py-1 font-label text-label-sm" data-design-text-token="label-sm">Under Review</span>
+                </td>
+                <td class="py-3.5 font-label text-label-sm text-light-on-surface-variant text-right tabular-nums" data-design-text-token="label-sm">09:42 AM</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 pr-4 font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Julian M.</td>
+                <td class="py-3.5 pr-4 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Submitted Pro membership receipt</td>
+                <td class="py-3.5 pr-4">
+                  <span class="rounded-full bg-light-surface-container-low text-light-on-surface-variant px-3 py-1 font-label text-label-sm" data-design-text-token="label-sm">Pending</span>
+                </td>
+                <td class="py-3.5 font-label text-label-sm text-light-on-surface-variant text-right tabular-nums" data-design-text-token="label-sm">Yesterday</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      </div><!-- /#admin-view-dashboard -->
+
+      <!-- Consolidated View: Members -->
+      <div id="admin-view-members" data-admin-view="members" hidden class="flex flex-col gap-gutter-xl">
+        <header class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-1">
+            <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Members</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Manage member profiles, identity verification badges, and subscription tiers.
+            </p>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <button type="button" data-theme-toggle aria-label="Toggle light or dark mode" class="liquid-glass-pill inline-flex items-center gap-1.5 rounded-full px-3.5 py-2 transition-colors duration-state-change hover:bg-blush-tint focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span data-theme-icon class="material-symbols-outlined text-title-md text-light-on-surface">dark_mode</span>
+              <span data-theme-label class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Dark</span>
+            </button>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined absolute left-3.5 text-title-md text-light-on-surface-variant pointer-events-none">search</span>
+              <input type="search" placeholder="Search members..." aria-label="Search members" class="liquid-glass-pill w-64 rounded-full pl-10 pr-4 py-2 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            </div>
+          </div>
+        </header>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <button type="button" class="liquid-glass-gold rounded-full px-4 py-1.5 font-label text-label-md">
+            <span data-design-text-token="label-md">All (1,248)</span>
+          </button>
+          <button type="button" class="liquid-glass-pill rounded-full text-light-on-surface-variant px-4 py-1.5 font-label text-label-md">
+            <span data-design-text-token="label-md">Verified (982)</span>
+          </button>
+          <button type="button" class="liquid-glass-pill rounded-full text-light-on-surface-variant px-4 py-1.5 font-label text-label-md">
+            <span data-design-text-token="label-md">Marriage-minded</span>
+          </button>
+          <button type="button" class="liquid-glass-pill rounded-full text-light-on-surface-variant px-4 py-1.5 font-label text-label-md">
+            <span data-design-text-token="label-md">Pending ID (14)</span>
+          </button>
+        </div>
+
+        <section class="liquid-glass-card rounded-3xl p-gutter-lg">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-light-outline-variant/50">
+                  <th class="py-3 pr-4 font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Member</th>
+                  <th class="py-3 pr-4 font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Intention</th>
+                  <th class="py-3 pr-4 font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Plan</th>
+                  <th class="py-3 pr-4 font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Verification</th>
+                  <th class="py-3 font-label text-label-md text-light-on-surface-variant text-right" data-design-text-token="label-md">Action</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant/30">
+                <tr>
+                  <td class="py-4 pr-4">
+                    <div class="flex items-center gap-gutter-sm">
+                      <img src="https://lh3.googleusercontent.com/aida/ALJJyrAXP842r3ldgtUo6H2upBYIE2RaJ3q2ghTIlirhnVVesH-v0aRBzO0RDBYyXAGeBTzvzi-J71Y4Fo3_hoSpFoEj9oYtWvX7TSgw2dhoj7pRJA9tDUlRs2bmWwPkzlVunkJpHhRo1HMGawQrz865fMW8bqIucxWMZmTAaJ60UJLk3Z73HI-EMlzVV2RQFjYI1XYS58JphVwvGVcFgh3HH49u95bbjiq-NePh-J0nGz3spDMSTu9DNdz-" alt="Elena" class="w-10 h-10 rounded-full object-cover shrink-0" data-stitch-original-src="856d9286fe93493f===../../images/profile_elena.jpg">
+                      <div>
+                        <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Elena Vance, 28</p>
+                        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">San Francisco · Joined Oct 2026</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="py-4 pr-4 font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Marriage-minded</td>
+                  <td class="py-4 pr-4 font-label text-label-md text-light-primary" data-design-text-token="label-md">Premium</td>
+                  <td class="py-4 pr-4">
+                    <span class="inline-flex items-center gap-1 rounded-full bg-sage-mist text-on-sage-mist px-3 py-1 font-label text-label-sm">
+                      <span class="material-symbols-outlined text-label-md" style="font-variation-settings: &#39;FILL&#39; 1;">verified</span>
+                      <span data-design-text-token="label-sm">Verified</span>
+                    </span>
+                  </td>
+                  <td class="py-4 text-right">
+                    <button type="button" class="rounded-full bg-light-surface-container-low text-light-on-surface px-4 py-1.5 font-label text-label-md border border-light-outline-variant/50">
+                      <span data-design-text-token="label-md">View</span>
+                    </button>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="py-4 pr-4">
+                    <div class="flex items-center gap-gutter-sm">
+                      <img src="https://lh3.googleusercontent.com/aida/ALJJyrA1_ZUSmUMTijAJhg8F8h3dWFdiWW72IbACqRYQBeQTRI57nUrSjmMbz7ZG41YSBqBqexRYpyBumCLcMC1Rd-FVw_-i23g5XODeT7lAKzg6pVL-KXmdBmhV_G-sIecXcmgXWNxVLCCrxU8FCcT6q46maLgne2QHGIjS2W-h-j4YWBA3E0dnpfta19fWXhvBJcv-_aViyR59tg2vNFPrl8BahQ5rPgT1c0BWQ7B6EknsO5OTTecD7Ib-" alt="Julian" class="w-10 h-10 rounded-full object-cover shrink-0" data-stitch-original-src="6021fb415f4514a4===../../images/profile_julian.jpg">
+                      <div>
+                        <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Julian Mercer, 31</p>
+                        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Marin · Joined Nov 2026</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="py-4 pr-4 font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Meaningful dating</td>
+                  <td class="py-4 pr-4 font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Pro</td>
+                  <td class="py-4 pr-4">
+                    <span class="inline-flex items-center gap-1 rounded-full bg-sage-mist text-on-sage-mist px-3 py-1 font-label text-label-sm">
+                      <span class="material-symbols-outlined text-label-md" style="font-variation-settings: &#39;FILL&#39; 1;">verified</span>
+                      <span data-design-text-token="label-sm">Verified</span>
+                    </span>
+                  </td>
+                  <td class="py-4 text-right">
+                    <button type="button" class="rounded-full bg-light-surface-container-low text-light-on-surface px-4 py-1.5 font-label text-label-md border border-light-outline-variant/50">
+                      <span data-design-text-token="label-md">View</span>
+                    </button>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="py-4 pr-4">
+                    <div class="flex items-center gap-gutter-sm">
+                      <img src="https://lh3.googleusercontent.com/aida/ALJJyrALXzbzrQHDY3PrIg2mO7UIBaFisLwO0G46NwjWZinbbddpwJKCNpSKyD9qCteQ9jF8f97dnP3gZu77xfrNrIoZAA1y9sO7WEWKBa6MXjHY2SXisYQGYVJVPyN0Af3es-oXWuE5KFodRTdzK8TKlYvveQ0hgOPYR3eBAOuNWHNd4BWohPpu4jXTp8sAmdJpJG4jAzorijyfhMKPO0JJ2ZkHuJbXm13_0qb4vFrvKLEphivRnHPD" alt="Maya" class="w-10 h-10 rounded-full object-cover shrink-0" data-stitch-original-src="6bfe27f3978cfaf7===../../images/avatar_maya.jpg">
+                      <div>
+                        <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Maya Lin, 30</p>
+                        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Oakland · Joined Dec 2026</p>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="py-4 pr-4 font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Marriage-minded</td>
+                  <td class="py-4 pr-4 font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Free</td>
+                  <td class="py-4 pr-4">
+                    <span class="rounded-full bg-blush-tint text-light-primary px-3 py-1 font-label text-label-sm" data-design-text-token="label-sm">Pending ID</span>
+                  </td>
+                  <td class="py-4 text-right">
+                    <button type="button" class="rounded-full bg-sage-mist text-on-sage-mist px-4 py-1.5 font-label text-label-md">
+                      <span data-design-text-token="label-md">Verify</span>
+                    </button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div><!-- /#admin-view-members -->
+
+      <!-- Consolidated View: Safety Reports -->
+      <div id="admin-view-reports" data-admin-view="reports" hidden class="flex flex-col gap-gutter-xl">
+        <header class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-1">
+            <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Safety Reports</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Review member safety flags with care and maintain a high-trust community.
+            </p>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <button type="button" data-theme-toggle aria-label="Toggle light or dark mode" class="liquid-glass-pill inline-flex items-center gap-1.5 rounded-full px-3.5 py-2 transition-colors duration-state-change hover:bg-blush-tint focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span data-theme-icon class="material-symbols-outlined text-title-md text-light-on-surface">dark_mode</span>
+              <span data-theme-label class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Dark</span>
+            </button>
+            <button type="button" class="liquid-glass-gold rounded-full px-4 py-2 font-label text-label-md">
+              <span data-design-text-token="label-md">Open (3)</span>
+            </button>
+            <button type="button" class="liquid-glass-pill rounded-full text-light-on-surface-variant px-4 py-2 font-label text-label-md">
+              <span data-design-text-token="label-md">Resolved (18)</span>
+            </button>
+          </div>
+        </header>
+
+        <section class="flex flex-col gap-gutter-md">
+          <article class="liquid-glass-card rounded-3xl p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="rounded-full bg-blush-tint text-light-primary px-3 py-1 font-label text-label-sm" data-design-text-token="label-sm">Unsolicited Link</span>
+                <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Marcus T. reported by Elena V.</h2>
+              </div>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">Today · 09:42 AM</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Member sent an external messaging link within the first two messages. Automated safety filter held the link for review.
+            </p>
+            <div class="flex items-center justify-end gap-gutter-sm pt-2">
+              <button type="button" class="liquid-glass-pill rounded-full text-light-on-surface px-4 py-2 font-label text-label-md">
+                <span data-design-text-token="label-md">Dismiss</span>
+              </button>
+              <button type="button" class="rounded-full bg-sage-mist text-on-sage-mist px-4 py-2 font-label text-label-md">
+                <span data-design-text-token="label-md">Send Warning</span>
+              </button>
+              <button type="button" class="rounded-full bg-light-error-container text-light-on-error-container px-4 py-2 font-label text-label-md">
+                <span data-design-text-token="label-md">Suspend Account</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="liquid-glass-card rounded-3xl p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="liquid-glass-pill rounded-full text-light-on-surface-variant px-3 py-1 font-label text-label-sm" data-design-text-token="label-sm">Photo Mismatch</span>
+                <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Devon K. · Automated Flag</h2>
+              </div>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">Yesterday · 06:18 PM</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Newly uploaded portrait did not match verified selfie likeness score (71%). Profile visibility paused pending re-verification.
+            </p>
+            <div class="flex items-center justify-end gap-gutter-sm pt-2">
+              <button type="button" class="liquid-glass-pill rounded-full text-light-on-surface px-4 py-2 font-label text-label-md">
+                <span data-design-text-token="label-md">Request Selfie</span>
+              </button>
+              <button type="button" class="rounded-full bg-sage-mist text-on-sage-mist px-4 py-2 font-label text-label-md">
+                <span data-design-text-token="label-md">Approve Photo</span>
+              </button>
+            </div>
+          </article>
+        </section>
+      </div><!-- /#admin-view-reports -->
+
+      <!-- Consolidated View: Customer Feedback -->
+      <div id="admin-view-feedbacks" data-admin-view="feedbacks" hidden class="flex flex-col gap-gutter-xl">
+        <header class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-1">
+            <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Customer Feedback</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Member sentiment, AI Coach ratings, and curated love stories across Hitch.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <button type="button" data-theme-toggle aria-label="Toggle light or dark mode" class="inline-flex items-center gap-1.5 rounded-full liquid-glass-pill px-3.5 py-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span data-theme-icon class="material-symbols-outlined text-title-md text-light-on-surface">dark_mode</span>
+              <span data-theme-label class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Dark</span>
+            </button>
+            <button type="button" class="rounded-full liquid-glass-gold px-4 py-2 font-label text-label-md">
+              <span data-design-text-token="label-md">All (342)</span>
+            </button>
+            <button type="button" class="rounded-full liquid-glass-pill text-light-on-surface-variant px-4 py-2 font-label text-label-md">
+              <span data-design-text-token="label-md">5 Stars (298)</span>
+            </button>
+            <button type="button" class="rounded-full liquid-glass-pill text-light-on-surface-variant px-4 py-2 font-label text-label-md">
+              <span data-design-text-token="label-md">Feature Requests</span>
+            </button>
+          </div>
+        </header>
+
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+          <article class="rounded-3xl liquid-glass-card p-gutter-lg border border-light-outline-variant/40 flex flex-col gap-1">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Average Rating</span>
+            <div class="flex items-baseline gap-2">
+              <span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">4.9</span>
+              <span class="rounded-full bg-sage-mist text-on-sage-mist px-2.5 py-0.5 font-label text-label-sm" data-design-text-token="label-sm">+0.2 this month</span>
+            </div>
+          </article>
+          <article class="rounded-3xl liquid-glass-card p-gutter-lg border border-light-outline-variant/40 flex flex-col gap-1">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Total Reviews</span>
+            <div class="flex items-baseline gap-2">
+              <span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">342</span>
+              <span class="rounded-full bg-blush-tint text-light-primary px-2.5 py-0.5 font-label text-label-sm" data-design-text-token="label-sm">28 new</span>
+            </div>
+          </article>
+          <article class="rounded-3xl liquid-glass-card p-gutter-lg border border-light-outline-variant/40 flex flex-col gap-1">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Positive Sentiment</span>
+            <div class="flex items-baseline gap-2">
+              <span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">96%</span>
+              <span class="rounded-full bg-sage-mist text-on-sage-mist px-2.5 py-0.5 font-label text-label-sm" data-design-text-token="label-sm">High trust</span>
+            </div>
+          </article>
+        </section>
+
+        <section class="flex flex-col gap-gutter-md">
+          <article class="rounded-3xl liquid-glass-card p-gutter-lg border border-light-outline-variant/40 flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAXP842r3ldgtUo6H2upBYIE2RaJ3q2ghTIlirhnVVesH-v0aRBzO0RDBYyXAGeBTzvzi-J71Y4Fo3_hoSpFoEj9oYtWvX7TSgw2dhoj7pRJA9tDUlRs2bmWwPkzlVunkJpHhRo1HMGawQrz865fMW8bqIucxWMZmTAaJ60UJLk3Z73HI-EMlzVV2RQFjYI1XYS58JphVwvGVcFgh3HH49u95bbjiq-NePh-J0nGz3spDMSTu9DNdz-" alt="Elena V." class="w-10 h-10 rounded-full object-cover" data-stitch-original-src="856d9286fe93493f===../../images/profile_elena.jpg">
+                <div>
+                  <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Elena V. · AI Coach</h2>
+                  <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">5.0 ★ · Today, 11:15 AM</span>
+                </div>
+              </div>
+              <span class="rounded-full bg-sage-mist text-on-sage-mist px-3 py-1 font-label text-label-sm" data-design-text-token="label-sm">Featured</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              &#34;The AI Coach prompts helped me skip awkward small talk and plan a calm Saturday coffee walk. Everything feels intentional and warm.&#34;
+            </p>
+            <div class="flex items-center justify-end gap-gutter-sm">
+              <button type="button" class="rounded-full liquid-glass-pill text-light-on-surface px-4 py-2 font-label text-label-md">
+                <span data-design-text-token="label-md">Send Thank You</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="rounded-3xl liquid-glass-card p-gutter-lg border border-light-outline-variant/40 flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA1_ZUSmUMTijAJhg8F8h3dWFdiWW72IbACqRYQBeQTRI57nUrSjmMbz7ZG41YSBqBqexRYpyBumCLcMC1Rd-FVw_-i23g5XODeT7lAKzg6pVL-KXmdBmhV_G-sIecXcmgXWNxVLCCrxU8FCcT6q46maLgne2QHGIjS2W-h-j4YWBA3E0dnpfta19fWXhvBJcv-_aViyR59tg2vNFPrl8BahQ5rPgT1c0BWQ7B6EknsO5OTTecD7Ib-" alt="Julian M." class="w-10 h-10 rounded-full object-cover" data-stitch-original-src="6021fb415f4514a4===../../images/profile_julian.jpg">
+                <div>
+                  <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Julian M. · App Experience</h2>
+                  <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">5.0 ★ · Yesterday</span>
+                </div>
+              </div>
+              <span class="rounded-full bg-blush-tint text-light-primary px-3 py-1 font-label text-label-sm" data-design-text-token="label-sm">Success Story</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              &#34;Unhurried, genuine profiles. Hitch feels like a quiet sanctuary compared to swipe apps—I met someone wonderful within two weeks.&#34;
+            </p>
+            <div class="flex items-center justify-end gap-gutter-sm">
+              <button type="button" class="rounded-full bg-sage-mist text-on-sage-mist px-4 py-2 font-label text-label-md">
+                <span data-design-text-token="label-md">Feature on App</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="rounded-3xl liquid-glass-card p-gutter-lg border border-light-outline-variant/40 flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrALXzbzrQHDY3PrIg2mO7UIBaFisLwO0G46NwjWZinbbddpwJKCNpSKyD9qCteQ9jF8f97dnP3gZu77xfrNrIoZAA1y9sO7WEWKBa6MXjHY2SXisYQGYVJVPyN0Af3es-oXWuE5KFodRTdzK8TKlYvveQ0hgOPYR3eBAOuNWHNd4BWohPpu4jXTp8sAmdJpJG4jAzorijyfhMKPO0JJ2ZkHuJbXm13_0qb4vFrvKLEphivRnHPD" alt="Maya R." class="w-10 h-10 rounded-full object-cover" data-stitch-original-src="6bfe27f3978cfaf7===../../images/avatar_maya.jpg">
+                <div>
+                  <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Maya R. · Feature Request</h2>
+                  <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">4.5 ★ · 2 days ago</span>
+                </div>
+              </div>
+              <span class="rounded-full bg-light-surface-container-low text-light-on-surface-variant px-3 py-1 font-label text-label-sm" data-design-text-token="label-sm">Needs Review</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              &#34;Would love an optional voice intro prompt on profiles so we can hear someone&#39;s warmth before our first coffee date.&#34;
+            </p>
+            <div class="flex items-center justify-end gap-gutter-sm">
+              <button type="button" class="rounded-full liquid-glass-gold px-4 py-2 font-label text-label-md">
+                <span data-design-text-token="label-md">Add to Roadmap</span>
+              </button>
+            </div>
+          </article>
+        </section>
+      </div><!-- /#admin-view-feedbacks -->
+
+      <!-- Consolidated View: AI Coach Prompts -->
+      <div id="admin-view-prompts" data-admin-view="prompts" hidden class="flex flex-col gap-gutter-xl">
+        <header class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-1">
+            <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">AI Coach Prompts</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Curate the tone, conversation starters, and guided reflections powering Hitch&#39;s Relationship Coach.
+            </p>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <button type="button" data-theme-toggle aria-label="Toggle light or dark mode" class="inline-flex items-center gap-1.5 rounded-full liquid-glass-pill px-3.5 py-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span data-theme-icon class="material-symbols-outlined text-title-md text-light-on-surface">dark_mode</span>
+              <span data-theme-label class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Dark</span>
+            </button>
+            <button id="btn-new-prompt" type="button" class="inline-flex items-center gap-2 rounded-full liquid-glass-gold px-gutter-lg py-3 font-label text-label-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span class="material-symbols-outlined text-title-md">add</span>
+              <span data-design-text-token="label-lg">New Prompt</span>
+            </button>
+          </div>
+        </header>
+
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+          <article class="rounded-3xl liquid-glass-card p-gutter-lg border border-light-outline-variant/40 flex flex-col gap-1">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Active Prompts</span>
+            <div class="flex items-baseline gap-2">
+              <span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">18</span>
+              <span class="rounded-full bg-sage-mist text-on-sage-mist px-2.5 py-0.5 font-label text-label-sm" data-design-text-token="label-sm">4 categories</span>
+            </div>
+          </article>
+          <article class="rounded-3xl liquid-glass-card p-gutter-lg border border-light-outline-variant/40 flex flex-col gap-1">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Helpful Rating</span>
+            <div class="flex items-baseline gap-2">
+              <span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">94%</span>
+              <span class="rounded-full bg-sage-mist text-on-sage-mist px-2.5 py-0.5 font-label text-label-sm" data-design-text-token="label-sm">+3% vs last mo</span>
+            </div>
+          </article>
+          <article class="rounded-3xl liquid-glass-card p-gutter-lg border border-light-outline-variant/40 flex flex-col gap-1">
+            <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Prompts Used Today</span>
+            <div class="flex items-baseline gap-2">
+              <span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">4,120</span>
+              <span class="rounded-full bg-blush-tint text-light-primary px-2.5 py-0.5 font-label text-label-sm" data-design-text-token="label-sm">Live</span>
+            </div>
+          </article>
+        </section>
+
+        <section class="flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+            <div id="prompt-filters" class="flex flex-wrap items-center gap-gutter-sm">
+              <button type="button" data-filter="all" class="filter-pill rounded-full liquid-glass-gold px-4 py-2 font-label text-label-md">
+                <span data-design-text-token="label-md">All Prompts</span>
+              </button>
+              <button type="button" data-filter="starter" class="filter-pill rounded-full liquid-glass-pill text-light-on-surface-variant px-4 py-2 font-label text-label-md">
+                <span data-design-text-token="label-md">Conversation Starters</span>
+              </button>
+              <button type="button" data-filter="reflection" class="filter-pill rounded-full liquid-glass-pill text-light-on-surface-variant px-4 py-2 font-label text-label-md">
+                <span data-design-text-token="label-md">Guided Reflections</span>
+              </button>
+              <button type="button" data-filter="pacing" class="filter-pill rounded-full liquid-glass-pill text-light-on-surface-variant px-4 py-2 font-label text-label-md">
+                <span data-design-text-token="label-md">Pacing &amp; Boundaries</span>
+              </button>
+            </div>
+            <div id="prompt-toast" hidden role="status" class="rounded-full bg-sage-mist text-on-sage-mist px-4 py-1.5 font-label text-label-md" data-design-text-token="label-md"></div>
+          </div>
+
+          <form id="new-prompt-form" hidden class="rounded-3xl liquid-glass-card p-gutter-lg border border-light-outline-variant/50 flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Create Coach Prompt</h2>
+              <button id="btn-cancel-prompt" type="button" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="label-md">Cancel</button>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-1">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Prompt Title</span>
+                <input id="input-prompt-title" type="text" required placeholder="e.g., Sunday Morning Walk Invitation" class="rounded-xl border border-light-outline-variant bg-light-surface px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/30">
+              </label>
+              <label class="flex flex-col gap-1">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Category</span>
+                <select id="input-prompt-cat" class="rounded-xl border border-light-outline-variant bg-light-surface px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/30">
+                  <option value="starter">Conversation Starter</option>
+                  <option value="reflection">Guided Reflection</option>
+                  <option value="pacing">Pacing &amp; Boundaries</option>
+                </select>
+              </label>
+            </div>
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">System Guidance</span>
+              <textarea id="input-prompt-body" rows="2" required placeholder="Write the warm, unhurried guidance the AI Coach will offer members..." class="rounded-xl border border-light-outline-variant bg-light-surface px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/30"></textarea>
+            </label>
+            <div class="flex justify-end">
+              <button type="submit" class="rounded-full liquid-glass-gold px-gutter-lg py-2.5 font-label text-label-lg">
+                <span data-design-text-token="label-lg">Publish Prompt</span>
+              </button>
+            </div>
+          </form>
+
+          <div id="prompts-list" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+            <article data-category="starter" class="prompt-card rounded-3xl liquid-glass-card p-gutter-lg border border-light-outline-variant/40 flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="rounded-full bg-blush-tint text-light-primary px-3 py-1 font-label text-label-sm" data-design-text-token="label-sm">Conversation Starter</span>
+                  <button type="button" class="status-toggle rounded-full bg-sage-mist text-on-sage-mist px-3 py-1 font-label text-label-sm" data-design-text-token="label-sm">Active</button>
+                </div>
+                <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Warm Invitation — First Coffee</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  &#34;Notice one shared ritual in their profile and invite them to a calm, 45-minute daytime coffee or botanical walk with zero evening pressure.&#34;
+                </p>
+              </div>
+              <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant/30">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Tone: Gentle &amp; Warm · 96% helpful</span>
+                <span class="font-label text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">1,480 uses</span>
+              </div>
+            </article>
+
+            <article data-category="reflection" class="prompt-card rounded-3xl liquid-glass-card p-gutter-lg border border-light-outline-variant/40 flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="rounded-full bg-sage-mist text-on-sage-mist px-3 py-1 font-label text-label-sm" data-design-text-token="label-sm">Guided Reflection</span>
+                  <button type="button" class="status-toggle rounded-full bg-sage-mist text-on-sage-mist px-3 py-1 font-label text-label-sm" data-design-text-token="label-sm">Active</button>
+                </div>
+                <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Attachment &amp; Pacing Check-In</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  &#34;Before replying right away, pause to notice what felt steady and reassuring in their last message rather than rushing to fill silence.&#34;
+                </p>
+              </div>
+              <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant/30">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Tone: Grounded · 95% helpful</span>
+                <span class="font-label text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">1,190 uses</span>
+              </div>
+            </article>
+
+            <article data-category="pacing" class="prompt-card rounded-3xl liquid-glass-card p-gutter-lg border border-light-outline-variant/40 flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="rounded-full bg-light-surface-container-low text-light-on-surface-variant px-3 py-1 font-label text-label-sm" data-design-text-token="label-sm">Pacing &amp; Boundaries</span>
+                  <button type="button" class="status-toggle rounded-full bg-sage-mist text-on-sage-mist px-3 py-1 font-label text-label-sm" data-design-text-token="label-sm">Active</button>
+                </div>
+                <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Values Alignment — Marriage-Minded</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  &#34;Ask an open, curious question about what a peaceful Sunday looks like a year from now—inviting long-term clarity without feeling like an interview.&#34;
+                </p>
+              </div>
+              <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant/30">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Tone: Thoughtful · 93% helpful</span>
+                <span class="font-label text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">890 uses</span>
+              </div>
+            </article>
+
+            <article data-category="starter" class="prompt-card rounded-3xl liquid-glass-card p-gutter-lg border border-light-outline-variant/40 flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="rounded-full bg-blush-tint text-light-primary px-3 py-1 font-label text-label-sm" data-design-text-token="label-sm">Conversation Starter</span>
+                  <button type="button" class="status-toggle rounded-full bg-light-surface-container-low text-light-on-surface-variant px-3 py-1 font-label text-label-sm" data-design-text-token="label-sm">Draft</button>
+                </div>
+                <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Follow-Up After First Date</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  &#34;Reference one specific moment you genuinely enjoyed—their laugh, a story, or the walk—and leave the door warmly open for a second meet.&#34;
+                </p>
+              </div>
+              <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant/30">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Tone: Warm · Pending review</span>
+                <span class="font-label text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">560 uses</span>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div><!-- /#admin-view-prompts -->
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const navLinks = Array.from(document.querySelectorAll('.admin-nav-link[data-admin-tab]'));
+      const views = Array.from(document.querySelectorAll('[data-admin-view]'));
+      const validTabs = ['dashboard', 'members', 'reports', 'feedbacks', 'prompts'];
+
+      function setAdminView(tab) {
+        const activeTab = validTabs.includes(tab) ? tab : 'dashboard';
+        views.forEach((v) => {
+          v.hidden = v.getAttribute('data-admin-view') !== activeTab;
+        });
+        navLinks.forEach((link) => {
+          const isMatch = link.getAttribute('data-admin-tab') === activeTab;
+          link.setAttribute('aria-current', isMatch ? 'page' : 'false');
+          link.classList.toggle('bg-blush-tint', isMatch);
+          link.classList.toggle('text-light-primary', isMatch);
+          link.classList.toggle('text-light-on-surface-variant', !isMatch);
+          link.classList.toggle('hover:bg-light-surface-container-low/60', !isMatch);
+          const icon = link.querySelector('.material-symbols-outlined');
+          if (icon) {
+            icon.style.fontVariationSettings = isMatch ? "'FILL' 1" : "'FILL' 0";
+          }
+        });
+      }
+
+      document.querySelectorAll('[data-admin-tab]').forEach((el) => {
+        el.addEventListener('click', (e) => {
+          const target = el.getAttribute('data-admin-tab');
+          if (target) {
+            e.preventDefault();
+            window.location.hash = target;
+            setAdminView(target);
+          }
+        });
+      });
+
+      function syncFromHash() {
+        const hash = (window.location.hash || '').replace('#', '').toLowerCase();
+        setAdminView(hash || 'dashboard');
+      }
+      window.addEventListener('hashchange', syncFromHash);
+      syncFromHash();
+
+      // AI Coach Prompts interactive logic
+      const filterPills = Array.from(document.querySelectorAll('.filter-pill'));
+      const promptsList = document.getElementById('prompts-list');
+      const toast = document.getElementById('prompt-toast');
+      const newBtn = document.getElementById('btn-new-prompt');
+      const cancelBtn = document.getElementById('btn-cancel-prompt');
+      const form = document.getElementById('new-prompt-form');
+
+      function showToast(msg) {
+        if (!toast) return;
+        toast.textContent = msg;
+        toast.hidden = false;
+      }
+
+      filterPills.forEach((pill) => {
+        pill.addEventListener('click', () => {
+          const cat = pill.getAttribute('data-filter');
+          filterPills.forEach((p) => {
+            const active = p === pill;
+            p.className = active
+              ? 'filter-pill rounded-full liquid-glass-gold px-4 py-2 font-label text-label-md'
+              : 'filter-pill rounded-full liquid-glass-pill text-light-on-surface-variant px-4 py-2 font-label text-label-md';
+          });
+          Array.from(document.querySelectorAll('.prompt-card')).forEach((card) => {
+            card.hidden = cat !== 'all' && card.getAttribute('data-category') !== cat;
+          });
+        });
+      });
+
+      promptsList?.addEventListener('click', (e) => {
+        const btn = e.target.closest('.status-toggle');
+        if (!btn) return;
+        const isActive = btn.textContent.trim() === 'Active';
+        btn.textContent = isActive ? 'Draft' : 'Active';
+        btn.className = isActive
+          ? 'status-toggle rounded-full bg-light-surface-container-low text-light-on-surface-variant px-3 py-1 font-label text-label-sm'
+          : 'status-toggle rounded-full bg-sage-mist text-on-sage-mist px-3 py-1 font-label text-label-sm';
+        showToast(isActive ? 'Prompt moved to Draft' : 'Prompt is now Active for AI Coach');
+      });
+
+      newBtn?.addEventListener('click', () => {
+        if (form) form.hidden = false;
+      });
+      cancelBtn?.addEventListener('click', () => {
+        if (form) form.hidden = true;
+      });
+
+      form?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const title = document.getElementById('input-prompt-title').value.trim();
+        const cat = document.getElementById('input-prompt-cat').value;
+        const body = document.getElementById('input-prompt-body').value.trim();
+        if (!title || !body || !promptsList) return;
+
+        const catLabels = {
+          starter: 'Conversation Starter',
+          reflection: 'Guided Reflection',
+          pacing: 'Pacing & Boundaries'
+        };
+
+        const card = document.createElement('article');
+        card.setAttribute('data-category', cat);
+        card.className = 'prompt-card rounded-3xl liquid-glass-card p-gutter-lg border border-light-outline-variant/40 flex flex-col justify-between gap-gutter-md';
+        card.innerHTML =
+          '<div class="flex flex-col gap-gutter-sm">' +
+            '<div class="flex items-center justify-between gap-gutter-sm">' +
+              '<span class="rounded-full bg-blush-tint text-light-primary px-3 py-1 font-label text-label-sm" data-design-text-token="label-sm">' + catLabels[cat] + '</span>' +
+              '<button type="button" class="status-toggle rounded-full bg-sage-mist text-on-sage-mist px-3 py-1 font-label text-label-sm" data-design-text-token="label-sm">Active</button>' +
+            '</div>' +
+            '<h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg"></h2>' +
+            '<p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md"></p>' +
+          '</div>' +
+          '<div class="flex items-center justify-between pt-2 border-t border-light-outline-variant/30">' +
+            '<span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Tone: Gentle &amp; Warm · Just added</span>' +
+            '<span class="font-label text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">0 uses</span>' +
+          '</div>';
+        card.querySelector('h2').textContent = title;
+        card.querySelector('p').textContent = '"' + body + '"';
+        promptsList.prepend(card);
+
+        form.reset();
+        form.hidden = true;
+        showToast('Published "' + title + '" to AI Coach');
+      });
+    })();
+  </script>
+
+
+</body></html>
